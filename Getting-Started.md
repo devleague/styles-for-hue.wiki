@@ -1,5 +1,3 @@
-# Getting Started
-
 1. On the **Home** page click on **Start Styling** or **Template** on the navigation bar.
 1. Use the _Edit sidebar_ and click on the _arrow_ next to Font and Div to show the menu to change styles.
     1. Font
