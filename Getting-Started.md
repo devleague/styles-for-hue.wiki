@@ -1,5 +1,5 @@
 1. On the **Home** page click on **Start Styling** or **Template** on the navigation bar.
-1. Use the _Edit sidebar_ and click on the _arrow_ next to Font and Div to show the menu to change styles.
+1. Use the _Edit Sidebar_ and click on the _Arrow_ next to Font and Div to show the menu to change styles.
     1. Font
         1. Pick Your Element: Change your fonts based on the type of element (p, h, selected, or all).
         1. Pick Your Font: Choose a font family.
@@ -10,4 +10,7 @@
         1. Pick Your Color: Select a div and change the color of the individual div.
 1. Saving: 
     1. Click on **Save Template** to create a unique link to your template for later editing.
+        1. Use **Update Template** to update your current saved template.
     1. Click on **Save Zip with HTML and CSS files** to download a .zip file of the HTML and CSS onto your computer.
+
+Hover over **Dropdown** on the _Edit Sidebar_ to view and access saved templates. Click on the hash (e.g. rJ_YxiKkg) in the **Dropdown** menu to go to saved template.
