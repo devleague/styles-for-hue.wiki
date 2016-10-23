@@ -10,4 +10,4 @@
         1. Pick Your Color: Select a div and change the color of the individual div.
 1. Saving: 
     1. Click on **Save Template** to create a unique link to your template for later editing.
-    1. Click on **Save Zip with HTML and CSS files** to download a zip file of the HTML and CSS onto your computer.
+    1. Click on **Save Zip with HTML and CSS files** to download a .zip file of the HTML and CSS onto your computer.
