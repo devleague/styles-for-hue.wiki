@@ -1,4 +1,4 @@
-# Styles for Hue
+# Welcome to Styles for Hue
 
 * [Getting Started](https://github.com/devleague/styles-for-hue/wiki/Getting-Started)
 
