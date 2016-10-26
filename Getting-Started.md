@@ -14,5 +14,5 @@
         1. Use **Update Styles** to update your current saved template.
     1. Click on **Export HTML and CSS Files** to download a .zip file of the HTML and CSS onto your computer.
 1. Loading Saved Styles/Templates:
-    1. Click on **Saved Styles**
+    1. Click on **Saved Styles** in the _Style Editor Sidebar_
     1. Using the _Choose Your Template_ dropdown menu, select a template to load.
