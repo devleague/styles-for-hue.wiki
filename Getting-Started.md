@@ -8,9 +8,11 @@
     1. Div
         1. Pick Your Palette: Use preset palettes to change div colors.
         1. Pick Your Color: Select a div and change the color of the individual div.
-1. Saving: 
+1. Saving:
+    1. Name your template/style using the _Name Your Style_ input field. You may choose to use the default name of Hue with a timestamp.
     1. Click on **Save Styles** to create a unique link to your template for later editing.
         1. Use **Update Styles** to update your current saved template.
     1. Click on **Export HTML and CSS Files** to download a .zip file of the HTML and CSS onto your computer.
-
-Hover over **Dropdown** on the _Style Editor Sidebar_ to view and access saved templates. Click on the hash (e.g. rJ_YxiKkg) in the **Dropdown** menu to go to saved template.
+1. Loading Saved Styles/Templates:
+    1. Click on **Saved Styles**
+    1. Using the _Choose Your Template_ dropdown menu, select a template to load.
